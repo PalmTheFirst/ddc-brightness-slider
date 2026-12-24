@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="ddc-brightness-slider">
+  <schema id="org.gnome.shell.extensions.ddc-brightness-slider"
+          path="/org/gnome/shell/extensions/ddc-brightness-slider/">
+
+    <key name="slider-position" type="s">
+      <choices>
+        <choice value="top"/>
+        <choice value="bottom"/>
+      </choices>
+      <default>'top'</default>
+      <summary>Slider position</summary>
+      <description>Where to place the brightness slider in Quick Settings.</description>
+    </key>
+
+    <key name="single-slider-mode" type="b">
+      <default>false</default>
+      <summary>Single slider for all monitors only</summary>
+      <description>Control all monitors with one combined slider and hide the per-monitor submenu when monitors are detected.</description>
+    </key>
+
+    <key name="debounce-ms" type="i">
+      <range min="0" max="1000"/>
+      <default>40</default>
+      <summary>Update interval while dragging (ms)</summary>
+      <description>Minimum wait time in milliseconds between consecutive brightness updates while dragging.</description>
+    </key>
+
+    <key name="show-percentage" type="b">
+      <default>true</default>
+      <summary>Show brightness percentage</summary>
+      <description>Display the current brightness percentage next to each monitor name in the submenu.</description>
+    </key>
+
+    <key name="hide-when-empty" type="b">
+      <default>false</default>
+      <summary>Hide slider when no monitors are found</summary>
+      <description>Only show the Quick Settings slider if at least one DDC monitor is detected.</description>
+    </key>
+
+    <key name="sync-on-open" type="b">
+      <default>false</default>
+      <summary>Sync brightness when opening menu</summary>
+      <description>Re-read current brightness values from ddcutil whenever the submenu opens.</description>
+    </key>
+
+    <key name="fast-i2c-write" type="b">
+      <default>true</default>
+      <summary>Fast direct I2C writes</summary>
+      <description>Send DDC/CI brightness packets directly to /dev/i2c-* in parallel for near-instant, synchronized multi-monitor updates.</description>
+    </key>
+
+    <key name="use-noverify" type="b">
+      <default>true</default>
+      <summary>Skip verification (--noverify)</summary>
+      <description>Pass --noverify to ddcutil setvcp for faster slider updates.</description>
+    </key>
+
+    <key name="sleep-multiplier" type="d">
+      <range min="0.0" max="2.0"/>
+      <default>0.0</default>
+      <summary>Sleep multiplier</summary>
+      <description>Custom --sleep-multiplier value passed to ddcutil. Set to 0.0 to use ddcutil's default.</description>
+    </key>
+
+    <key name="ddcutil-path" type="s">
+      <default>'ddcutil'</default>
+      <summary>ddcutil executable</summary>
+      <description>Executable name or absolute path to ddcutil.</description>
+    </key>
+
+  </schema>
+</schemalist>

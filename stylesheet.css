@@ -1,0 +1,28 @@
+.ddc-brightness-header-row {
+    spacing: 12px;
+}
+
+.ddc-brightness-monitor-name {
+    font-weight: 600;
+}
+
+.ddc-brightness-percent {
+    font-size: 0.9em;
+    font-variant-numeric: tabular-nums;
+    color: rgba(255, 255, 255, 0.72);
+    min-width: 3.2em;
+    text-align: right;
+}
+
+.ddc-brightness-status-title {
+    font-weight: 600;
+}
+
+.ddc-brightness-status-hint {
+    font-size: 0.9em;
+    color: rgba(255, 255, 255, 0.68);
+}
+
+.ddc-brightness-header-button {
+    padding: 6px;
+}

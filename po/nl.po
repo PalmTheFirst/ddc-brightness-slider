@@ -1,0 +1,126 @@
+# Dutch translations for DDC Brightness Slider.
+# Copyright (C) 2026
+# This file is distributed under the same license as the DDC Brightness Slider package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ddc-brightness-slider 1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 21:15+0100\n"
+"PO-Revision-Date: 2026-12-22 21:15+0100\n"
+"Last-Translator: Palm\n"
+"Language-Team: Dutch\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Monitor Brightness"
+msgstr "Schermhelderheid"
+
+msgid "Open monitor brightness menu"
+msgstr "Menu voor schermhelderheid openen"
+
+msgid "Refresh monitors"
+msgstr "Schermen opnieuw zoeken"
+
+msgid "Settings"
+msgstr "Instellingen"
+
+msgid "Detecting monitors…"
+msgstr "Schermen zoeken…"
+
+msgid "No DDC monitors detected"
+msgstr "Geen DDC-schermen gevonden"
+
+msgid "Make sure DDC/CI is enabled in your monitor OSD and ddcutil has access to /dev/i2c-*."
+msgstr "Controleer of DDC/CI is ingeschakeld op je monitor en of ddcutil toegang heeft tot /dev/i2c-*."
+
+msgid "ddcutil command not found"
+msgstr "Commando ddcutil niet gevonden"
+
+msgid "Install ddcutil or configure its path in the extension settings."
+msgstr "Installeer ddcutil of stel het juiste pad in bij de extensie-instellingen."
+
+#, c-format
+msgid "%d monitor"
+msgid_plural "%d monitors"
+msgstr[0] "%d scherm"
+msgstr[1] "%d schermen"
+
+#, c-format
+msgid "Display %d"
+msgstr "Scherm %d"
+
+msgid "General"
+msgstr "Algemeen"
+
+msgid "Quick Settings"
+msgstr "Snelle instellingen"
+
+msgid "Slider position"
+msgstr "Positie van de slider"
+
+msgid "Where to place the brightness slider in Quick Settings"
+msgstr "Waar de helderheidsslider in Quick Settings wordt geplaatst"
+
+msgid "Top (with system sliders)"
+msgstr "Bovenaan (bij de systeemsliders)"
+
+msgid "Bottom (default extension area)"
+msgstr "Onderaan (standaard extensieplek)"
+
+msgid "Single slider for all monitors only"
+msgstr "Alleen één slider voor alle schermen"
+
+msgid "Control all monitors with one slider and hide the per-monitor submenu"
+msgstr "Bedien alle schermen met één slider en verberg het submenu voor losse schermen"
+
+msgid "Show brightness percentage"
+msgstr "Helderheidspercentage tonen"
+
+msgid "Display the current percentage next to each monitor in the submenu"
+msgstr "Toon het huidige percentage naast elk scherm in het submenu"
+
+msgid "Hide slider when no monitors are found"
+msgstr "Slider verbergen als er geen schermen zijn"
+
+msgid "Only show the slider in Quick Settings if at least one DDC monitor is detected"
+msgstr "Toon de slider alleen wanneer minstens één DDC-scherm is gevonden"
+
+msgid "Sync brightness when opening menu"
+msgstr "Helderheid synchroniseren bij openen"
+
+msgid "Re-read current monitor values from ddcutil when opening the submenu"
+msgstr "Lees actuele schermwaarden opnieuw uit bij het openen van het submenu"
+
+msgid "Performance & Compatibility"
+msgstr "Prestaties en compatibiliteit"
+
+msgid "Fast direct I2C writes"
+msgstr "Snelle directe I2C-aansturing"
+
+msgid "Send DDC/CI brightness directly to /dev/i2c-* in parallel for near-instant, synchronized updates (falls back to ddcutil automatically)"
+msgstr "Stuur helderheid direct en parallel naar /dev/i2c-* voor vrijwel directe, gelijktijdige updates (valt automatisch terug op ddcutil)"
+
+msgid "Update interval while dragging (ms)"
+msgstr "Update-interval tijdens slepen (ms)"
+
+msgid "Minimum time between brightness updates while dragging; lower values feel smoother"
+msgstr "Minimale tijd tussen helderheidsupdates tijdens het slepen; lager voelt vloeiender aan"
+
+msgid "Skip verification (--noverify)"
+msgstr "Verificatie overslaan (--noverify)"
+
+msgid "Faster brightness updates without reading back every change from the monitor"
+msgstr "Snellere helderheidsaanpassingen zonder elke wijziging terug te lezen"
+
+msgid "Sleep multiplier"
+msgstr "Sleep-multiplier"
+
+msgid "0.0 uses ddcutil’s default dynamic sleep; adjust only if a monitor is slow or unreliable"
+msgstr "0,0 gebruikt de standaardinstelling van ddcutil; pas alleen aan bij trage of onbetrouwbare monitoren"
+
+msgid "ddcutil executable"
+msgstr "Pad naar ddcutil"

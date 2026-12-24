@@ -1,0 +1,17 @@
+{
+  "uuid": "ddc-brightness-slider@palm",
+  "name": "DDC Brightness Slider",
+  "description": "Adjust external monitor brightness via ddcutil directly from GNOME Quick Settings.",
+  "shell-version": [
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.ddc-brightness-slider",
+  "gettext-domain": "ddc-brightness-slider",
+  "url": "https://github.com/PalmTheFirst/ddc-brightness-slider",
+  "version": 1
+}

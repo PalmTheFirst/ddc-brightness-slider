@@ -1,0 +1,14 @@
+# Build & compiled artifacts
+dist/
+locale/
+schemas/gschemas.compiled
+*.shell-extension.zip
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Editor / OS clutter
+.DS_Store
+*~
+*.swp
